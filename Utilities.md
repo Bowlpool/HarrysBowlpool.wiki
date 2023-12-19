@@ -24,3 +24,6 @@ A script which will refresh the game data based on the CFBD API. Any games that 
 
 ## refreshPlayerData.py
 A script which will update the players score based on their picks and the games score in the SQL database. This is intended to be run after refreshGameData.py
+
+## versionUtil.py
+A utility which will retrieve the current version as well as update it in the SQL database. 
